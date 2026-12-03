@@ -379,9 +379,10 @@
     /* Photo with the greeting arched around it */
     .intro-arch {
       position: relative;
-      width: min(100%, 380px);
+      width: min(calc(100% + 2rem), 560px);
       aspect-ratio: 380 / 340;
-      margin: 0 auto;
+      margin: 0 0 0 50%;
+      transform: translateX(-50%);
     }
 
     .intro-arch-text {
@@ -1376,7 +1377,7 @@
         ticking = false;
         var r = wrap.getBoundingClientRect();
         var centerY = r.top + r.height / 2;
-        var on = centerY < window.innerHeight * 0.42 && r.bottom > 0;
+        var on = centerY < window.innerHeight * 0.5 && r.bottom > 0;
         logo.classList.toggle('show', on);
       }
       function onScroll() {
